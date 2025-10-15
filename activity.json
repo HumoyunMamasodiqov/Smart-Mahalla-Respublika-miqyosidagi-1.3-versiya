@@ -3,94 +3,6 @@
     "action": "Tizimga kirish",
     "details": "hokim tizimga kirdi",
     "username": "hokim",
-    "timestamp": "2025-10-07T19:29:42.282946",
-    "time_display": "19:29",
-    "date_display": "07.10.2025"
-  },
-  {
-    "action": "Xodim qo'shildi",
-    "details": "Andijon viloyati, Asakaa tumani, Guzar mfy - hokim_yordamchisi: fdsaf",
-    "username": "hokim",
-    "timestamp": "2025-10-07T19:44:20.741659",
-    "time_display": "19:44",
-    "date_display": "07.10.2025"
-  },
-  {
-    "action": "Tizimga kirish",
-    "details": "hokim tizimga kirdi",
-    "username": "hokim",
-    "timestamp": "2025-10-08T07:27:50.798204",
-    "time_display": "07:27",
-    "date_display": "08.10.2025"
-  },
-  {
-    "action": "Tizimga kirish",
-    "details": "hokim tizimga kirdi",
-    "username": "hokim",
-    "timestamp": "2025-10-11T00:25:05.896138",
-    "time_display": "00:25",
-    "date_display": "11.10.2025"
-  },
-  {
-    "action": "Yangi viloyat qo'shildi",
-    "details": "jhcgj qo'shildi",
-    "username": "hokim",
-    "timestamp": "2025-10-11T00:25:13.669306",
-    "time_display": "00:25",
-    "date_display": "11.10.2025"
-  },
-  {
-    "action": "Yangi tuman/shahar qo'shildi",
-    "details": "jhcgj, jcghj (shahar) qo'shildi",
-    "username": "hokim",
-    "timestamp": "2025-10-11T00:25:21.300132",
-    "time_display": "00:25",
-    "date_display": "11.10.2025"
-  },
-  {
-    "action": "Tizimga kirish",
-    "details": "hokim tizimga kirdi",
-    "username": "hokim",
-    "timestamp": "2025-10-11T19:29:18.251283",
-    "time_display": "19:29",
-    "date_display": "11.10.2025"
-  },
-  {
-    "action": "Xodim tahrirlandi",
-    "details": "Andijon viloyati, Asakaa tumani, Guzar mfy - hokim5: Gopirov Zokirjondw",
-    "username": "hokim",
-    "timestamp": "2025-10-11T19:29:41.867093",
-    "time_display": "19:29",
-    "date_display": "11.10.2025"
-  },
-  {
-    "action": "Xodim o'chirildi",
-    "details": "Andijon viloyati, Asakaa tumani, Guzar mfy - hokim_yordamchisi: fdsaf",
-    "username": "hokim",
-    "timestamp": "2025-10-11T19:29:46.346398",
-    "time_display": "19:29",
-    "date_display": "11.10.2025"
-  },
-  {
-    "action": "Xodim qo'shildi",
-    "details": "Andijon viloyati, Asakaa tumani, Guzar mfy - efew: efew",
-    "username": "hokim",
-    "timestamp": "2025-10-11T19:29:53.740477",
-    "time_display": "19:29",
-    "date_display": "11.10.2025"
-  },
-  {
-    "action": "Yangi MFY qo'shildi",
-    "details": "Andijon viloyati, Asakaa tumani, frewfwe MFYsi qo'shildi",
-    "username": "hokim",
-    "timestamp": "2025-10-11T19:30:05.865156",
-    "time_display": "19:30",
-    "date_display": "11.10.2025"
-  },
-  {
-    "action": "Tizimga kirish",
-    "details": "hokim tizimga kirdi",
-    "username": "hokim",
     "timestamp": "2025-10-13T12:35:20.986930",
     "time_display": "12:35",
     "date_display": "13.10.2025"
@@ -397,6 +309,94 @@
     "username": "hokim",
     "timestamp": "2025-10-15T16:20:13.006017",
     "time_display": "16:20",
+    "date_display": "15.10.2025"
+  },
+  {
+    "action": "Tizimga kirish",
+    "details": "hokim tizimga kirdi",
+    "username": "hokim",
+    "timestamp": "2025-10-15T19:52:51.618184",
+    "time_display": "19:52",
+    "date_display": "15.10.2025"
+  },
+  {
+    "action": "Yangi MFY qo'shildi",
+    "details": "Andijon viloyati, Paxtaob, rew MFYsi qo'shildi",
+    "username": "hokim",
+    "timestamp": "2025-10-15T20:06:00.757794",
+    "time_display": "20:06",
+    "date_display": "15.10.2025"
+  },
+  {
+    "action": "Xodim qo'shildi",
+    "details": "Andijon viloyati, Paxtaob, rew - MFY Raisi: erw",
+    "username": "hokim",
+    "timestamp": "2025-10-15T20:06:01.314268",
+    "time_display": "20:06",
+    "date_display": "15.10.2025"
+  },
+  {
+    "action": "Xodim qo'shildi",
+    "details": "Andijon viloyati, Paxtaob, rew - MFY Kotibi: erwr",
+    "username": "hokim",
+    "timestamp": "2025-10-15T20:06:01.506777",
+    "time_display": "20:06",
+    "date_display": "15.10.2025"
+  },
+  {
+    "action": "Xodim qo'shildi",
+    "details": "Andijon viloyati, Paxtaob, rew - Qishloq Oqsoqoli: erew",
+    "username": "hokim",
+    "timestamp": "2025-10-15T20:06:01.852836",
+    "time_display": "20:06",
+    "date_display": "15.10.2025"
+  },
+  {
+    "action": "Xodim qo'shildi",
+    "details": "Andijon viloyati, Paxtaob, rew - Yoshlar Yetakchisi: re",
+    "username": "hokim",
+    "timestamp": "2025-10-15T20:06:02.123801",
+    "time_display": "20:06",
+    "date_display": "15.10.2025"
+  },
+  {
+    "action": "Tizimga kirish",
+    "details": "hokim tizimga kirdi",
+    "username": "hokim",
+    "timestamp": "2025-10-15T22:44:01.335301",
+    "time_display": "22:44",
+    "date_display": "15.10.2025"
+  },
+  {
+    "action": "Yangi MFY qo'shildi",
+    "details": "Andijon viloyati, Paxtaob, FSDFSDFSDFSDFSDweq MFYsi qo'shildi",
+    "username": "hokim",
+    "timestamp": "2025-10-15T22:45:26.859157",
+    "time_display": "22:45",
+    "date_display": "15.10.2025"
+  },
+  {
+    "action": "Xodim tahrirlandi",
+    "details": "Andijon viloyati, Paxtaob, FSDFSDFSDFSDFSDweq - MFY raisi: ewqe",
+    "username": "hokim",
+    "timestamp": "2025-10-15T22:45:38.581993",
+    "time_display": "22:45",
+    "date_display": "15.10.2025"
+  },
+  {
+    "action": "Xodim tahrirlandi",
+    "details": "Andijon viloyati, Paxtaob, FSDFSDFSDFSDFSDweq - IIB inspektori: eqweqw",
+    "username": "hokim",
+    "timestamp": "2025-10-15T22:45:52.145698",
+    "time_display": "22:45",
+    "date_display": "15.10.2025"
+  },
+  {
+    "action": "Xodim tahrirlandi",
+    "details": "Andijon viloyati, Paxtaob, FSDFSDFSDFSDFSDweq - MFY raisi: ewqe",
+    "username": "hokim",
+    "timestamp": "2025-10-15T22:46:05.427186",
+    "time_display": "22:46",
     "date_display": "15.10.2025"
   }
 ]

@@ -623,6 +623,7 @@
             border: none;
             background: rgba(13, 110, 253, 0.1);
             color: #084298;
+            border-left: 4px solid #0d6efd;
         }
 
         .staff-row input[readonly] {
@@ -630,6 +631,19 @@
             border-color: #e9ecef;
             color: #6c757d;
             font-weight: 500;
+        }
+
+        .staff-row input[type="text"]:not([readonly])::placeholder {
+            color: #6c757d;
+            font-style: italic;
+        }
+
+        .staff-row .badge.bg-primary {
+            background: linear-gradient(135deg, #4361ee, #3a0ca3) !important;
+        }
+
+        .staff-row .badge.bg-secondary {
+            background: linear-gradient(135deg, #6c757d, #495057) !important;
         }
 
         /* Responsive dizayn */
@@ -692,6 +706,16 @@
             .staff-row {
                 flex-direction: column;
                 gap: 10px;
+            }
+            
+            .staff-row .row {
+                margin: 0;
+            }
+            
+            .staff-row .col-md-4,
+            .staff-row .col-md-3,
+            .staff-row .col-md-1 {
+                margin-bottom: 10px;
             }
             
             .theme-switcher {
@@ -1080,7 +1104,7 @@
         </div>
     </div>
 
-    <!-- MFY qo'shish modal (YANGILANGAN) -->
+    <!-- YANGILANGAN MFY qo'shish modal -->
     <div class="modal fade" id="addMfyModal" tabindex="-1" aria-labelledby="addMfyModalLabel" aria-hidden="true">
         <div class="modal-dialog modal-lg">
             <div class="modal-content">
@@ -1136,194 +1160,18 @@
                             
                             <div class="alert alert-info mb-3">
                                 <i class="fas fa-info-circle me-2"></i>
-                                Quyidagi asosiy lavozimlar avtomatik qo'shiladi. Kerakli xodimlarning ismini kiriting.
+                                Quyidagi asosiy lavozimlar avtomatik qo'shiladi. Faqat kerakli xodimlarning ismini kiriting.
                             </div>
                             
                             <!-- TAYYOR LAVOZIMLAR RO'YXATI -->
                             <div id="predefinedStaffContainer" class="dynamic-staff-section">
-                                <!-- Asosiy 7 ta lavozim -->
+                                <!-- Asosiy 8 ta lavozim -->
                                 <div class="staff-row">
                                     <div class="flex-grow-1">
                                         <div class="row g-2">
                                             <div class="col-md-4">
-                                                <input type="text" class="form-control" value="MFY Raisi" readonly>
-                                                <input type="hidden" name="staff_lavozim[]" value="MFY Raisi">
-                                            </div>
-                                            <div class="col-md-4">
-                                                <input type="text" class="form-control" name="staff_ism[]" 
-                                                       placeholder="FISH" required>
-                                            </div>
-                                            <div class="col-md-3">
-                                                <div class="input-group">
-                                                    <span class="input-group-text">+998</span>
-                                                    <input type="text" class="form-control" name="staff_telefon[]" 
-                                                           placeholder="XX-XXX-XX-XX">
-                                                </div>
-                                            </div>
-                                            <div class="col-md-1">
-                                                <span class="badge bg-primary">Asosiy</span>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                                
-                                <div class="staff-row">
-                                    <div class="flex-grow-1">
-                                        <div class="row g-2">
-                                            <div class="col-md-4">
-                                                <input type="text" class="form-control" value="MFY Kotibi" readonly>
-                                                <input type="hidden" name="staff_lavozim[]" value="MFY Kotibi">
-                                            </div>
-                                            <div class="col-md-4">
-                                                <input type="text" class="form-control" name="staff_ism[]" 
-                                                       placeholder="FISH" required>
-                                            </div>
-                                            <div class="col-md-3">
-                                                <div class="input-group">
-                                                    <span class="input-group-text">+998</span>
-                                                    <input type="text" class="form-control" name="staff_telefon[]" 
-                                                           placeholder="XX-XXX-XX-XX">
-                                                </div>
-                                            </div>
-                                            <div class="col-md-1">
-                                                <span class="badge bg-primary">Asosiy</span>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                                
-                                <div class="staff-row">
-                                    <div class="flex-grow-1">
-                                        <div class="row g-2">
-                                            <div class="col-md-4">
-                                                <input type="text" class="form-control" value="Qishloq Oqsoqoli" readonly>
-                                                <input type="hidden" name="staff_lavozim[]" value="Qishloq Oqsoqoli">
-                                            </div>
-                                            <div class="col-md-4">
-                                                <input type="text" class="form-control" name="staff_ism[]" 
-                                                       placeholder="FISH" required>
-                                            </div>
-                                            <div class="col-md-3">
-                                                <div class="input-group">
-                                                    <span class="input-group-text">+998</span>
-                                                    <input type="text" class="form-control" name="staff_telefon[]" 
-                                                           placeholder="XX-XXX-XX-XX">
-                                                </div>
-                                            </div>
-                                            <div class="col-md-1">
-                                                <span class="badge bg-primary">Asosiy</span>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                                
-                                <div class="staff-row">
-                                    <div class="flex-grow-1">
-                                        <div class="row g-2">
-                                            <div class="col-md-4">
-                                                <input type="text" class="form-control" value="Yoshlar Yetakchisi" readonly>
-                                                <input type="hidden" name="staff_lavozim[]" value="Yoshlar Yetakchisi">
-                                            </div>
-                                            <div class="col-md-4">
-                                                <input type="text" class="form-control" name="staff_ism[]" 
-                                                       placeholder="FISH" required>
-                                            </div>
-                                            <div class="col-md-3">
-                                                <div class="input-group">
-                                                    <span class="input-group-text">+998</span>
-                                                    <input type="text" class="form-control" name="staff_telefon[]" 
-                                                           placeholder="XX-XXX-XX-XX">
-                                                </div>
-                                            </div>
-                                            <div class="col-md-1">
-                                                <span class="badge bg-primary">Asosiy</span>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                                
-                                <div class="staff-row">
-                                    <div class="flex-grow-1">
-                                        <div class="row g-2">
-                                            <div class="col-md-4">
-                                                <input type="text" class="form-control" value="Ayollar Faolligi" readonly>
-                                                <input type="hidden" name="staff_lavozim[]" value="Ayollar Faolligi">
-                                            </div>
-                                            <div class="col-md-4">
-                                                <input type="text" class="form-control" name="staff_ism[]" 
-                                                       placeholder="FISH" required>
-                                            </div>
-                                            <div class="col-md-3">
-                                                <div class="input-group">
-                                                    <span class="input-group-text">+998</span>
-                                                    <input type="text" class="form-control" name="staff_telefon[]" 
-                                                           placeholder="XX-XXX-XX-XX">
-                                                </div>
-                                            </div>
-                                            <div class="col-md-1">
-                                                <span class="badge bg-primary">Asosiy</span>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                                
-                                <div class="staff-row">
-                                    <div class="flex-grow-1">
-                                        <div class="row g-2">
-                                            <div class="col-md-4">
-                                                <input type="text" class="form-control" value="Mahalla Komiteti A'zosi" readonly>
-                                                <input type="hidden" name="staff_lavozim[]" value="Mahalla Komiteti A'zosi">
-                                            </div>
-                                            <div class="col-md-4">
-                                                <input type="text" class="form-control" name="staff_ism[]" 
-                                                       placeholder="FISH" required>
-                                            </div>
-                                            <div class="col-md-3">
-                                                <div class="input-group">
-                                                    <span class="input-group-text">+998</span>
-                                                    <input type="text" class="form-control" name="staff_telefon[]" 
-                                                           placeholder="XX-XXX-XX-XX">
-                                                </div>
-                                            </div>
-                                            <div class="col-md-1">
-                                                <span class="badge bg-primary">Asosiy</span>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                                
-                                <div class="staff-row">
-                                    <div class="flex-grow-1">
-                                        <div class="row g-2">
-                                            <div class="col-md-4">
-                                                <input type="text" class="form-control" value="Ijrochi Xodim" readonly>
-                                                <input type="hidden" name="staff_lavozim[]" value="Ijrochi Xodim">
-                                            </div>
-                                            <div class="col-md-4">
-                                                <input type="text" class="form-control" name="staff_ism[]" 
-                                                       placeholder="FISH" required>
-                                            </div>
-                                            <div class="col-md-3">
-                                                <div class="input-group">
-                                                    <span class="input-group-text">+998</span>
-                                                    <input type="text" class="form-control" name="staff_telefon[]" 
-                                                           placeholder="XX-XXX-XX-XX">
-                                                </div>
-                                            </div>
-                                            <div class="col-md-1">
-                                                <span class="badge bg-primary">Asosiy</span>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                                
-                                <!-- Qo'shimcha 8-lavozim (ixtiyoriy) -->
-                                <div class="staff-row">
-                                    <div class="flex-grow-1">
-                                        <div class="row g-2">
-                                            <div class="col-md-4">
-                                                <input type="text" class="form-control" value="Qo'shimcha Lavozim" readonly>
-                                                <input type="hidden" name="staff_lavozim[]" value="Qo'shimcha Lavozim">
+                                                <input type="text" class="form-control" value="IIB inspektori" readonly>
+                                                <input type="hidden" name="staff_lavozim[]" value="IIB inspektori">
                                             </div>
                                             <div class="col-md-4">
                                                 <input type="text" class="form-control" name="staff_ism[]" 
@@ -1337,7 +1185,182 @@
                                                 </div>
                                             </div>
                                             <div class="col-md-1">
-                                                <span class="badge bg-secondary">Ixtiyoriy</span>
+                                                <span class="badge bg-primary">Asosiy</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="staff-row">
+                                    <div class="flex-grow-1">
+                                        <div class="row g-2">
+                                            <div class="col-md-4">
+                                                <input type="text" class="form-control" value="MFY raisi" readonly>
+                                                <input type="hidden" name="staff_lavozim[]" value="MFY raisi">
+                                            </div>
+                                            <div class="col-md-4">
+                                                <input type="text" class="form-control" name="staff_ism[]" 
+                                                       placeholder="FISH (ixtiyoriy)">
+                                            </div>
+                                            <div class="col-md-3">
+                                                <div class="input-group">
+                                                    <span class="input-group-text">+998</span>
+                                                    <input type="text" class="form-control" name="staff_telefon[]" 
+                                                           placeholder="XX-XXX-XX-XX">
+                                                </div>
+                                            </div>
+                                            <div class="col-md-1">
+                                                <span class="badge bg-primary">Asosiy</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="staff-row">
+                                    <div class="flex-grow-1">
+                                        <div class="row g-2">
+                                            <div class="col-md-4">
+                                                <input type="text" class="form-control" value="Xokim" readonly>
+                                                <input type="hidden" name="staff_lavozim[]" value="Xokim">
+                                            </div>
+                                            <div class="col-md-4">
+                                                <input type="text" class="form-control" name="staff_ism[]" 
+                                                       placeholder="FISH (ixtiyoriy)">
+                                            </div>
+                                            <div class="col-md-3">
+                                                <div class="input-group">
+                                                    <span class="input-group-text">+998</span>
+                                                    <input type="text" class="form-control" name="staff_telefon[]" 
+                                                           placeholder="XX-XXX-XX-XX">
+                                                </div>
+                                            </div>
+                                            <div class="col-md-1">
+                                                <span class="badge bg-primary">Asosiy</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="staff-row">
+                                    <div class="flex-grow-1">
+                                        <div class="row g-2">
+                                            <div class="col-md-4">
+                                                <input type="text" class="form-control" value="Xokim yordamchisi" readonly>
+                                                <input type="hidden" name="staff_lavozim[]" value="Xokim yordamchisi">
+                                            </div>
+                                            <div class="col-md-4">
+                                                <input type="text" class="form-control" name="staff_ism[]" 
+                                                       placeholder="FISH (ixtiyoriy)">
+                                            </div>
+                                            <div class="col-md-3">
+                                                <div class="input-group">
+                                                    <span class="input-group-text">+998</span>
+                                                    <input type="text" class="form-control" name="staff_telefon[]" 
+                                                           placeholder="XX-XXX-XX-XX">
+                                                </div>
+                                            </div>
+                                            <div class="col-md-1">
+                                                <span class="badge bg-primary">Asosiy</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="staff-row">
+                                    <div class="flex-grow-1">
+                                        <div class="row g-2">
+                                            <div class="col-md-4">
+                                                <input type="text" class="form-control" value="Yoshlar yetakchisi" readonly>
+                                                <input type="hidden" name="staff_lavozim[]" value="Yoshlar yetakchisi">
+                                            </div>
+                                            <div class="col-md-4">
+                                                <input type="text" class="form-control" name="staff_ism[]" 
+                                                       placeholder="FISH (ixtiyoriy)">
+                                            </div>
+                                            <div class="col-md-3">
+                                                <div class="input-group">
+                                                    <span class="input-group-text">+998</span>
+                                                    <input type="text" class="form-control" name="staff_telefon[]" 
+                                                           placeholder="XX-XXX-XX-XX">
+                                                </div>
+                                            </div>
+                                            <div class="col-md-1">
+                                                <span class="badge bg-primary">Asosiy</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="staff-row">
+                                    <div class="flex-grow-1">
+                                        <div class="row g-2">
+                                            <div class="col-md-4">
+                                                <input type="text" class="form-control" value="Xotin-qizlar faoli" readonly>
+                                                <input type="hidden" name="staff_lavozim[]" value="Xotin-qizlar faoli">
+                                            </div>
+                                            <div class="col-md-4">
+                                                <input type="text" class="form-control" name="staff_ism[]" 
+                                                       placeholder="FISH (ixtiyoriy)">
+                                            </div>
+                                            <div class="col-md-3">
+                                                <div class="input-group">
+                                                    <span class="input-group-text">+998</span>
+                                                    <input type="text" class="form-control" name="staff_telefon[]" 
+                                                           placeholder="XX-XXX-XX-XX">
+                                                </div>
+                                            </div>
+                                            <div class="col-md-1">
+                                                <span class="badge bg-primary">Asosiy</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="staff-row">
+                                    <div class="flex-grow-1">
+                                        <div class="row g-2">
+                                            <div class="col-md-4">
+                                                <input type="text" class="form-control" value="Ijtimoiy xodim" readonly>
+                                                <input type="hidden" name="staff_lavozim[]" value="Ijtimoiy xodim">
+                                            </div>
+                                            <div class="col-md-4">
+                                                <input type="text" class="form-control" name="staff_ism[]" 
+                                                       placeholder="FISH (ixtiyoriy)">
+                                            </div>
+                                            <div class="col-md-3">
+                                                <div class="input-group">
+                                                    <span class="input-group-text">+998</span>
+                                                    <input type="text" class="form-control" name="staff_telefon[]" 
+                                                           placeholder="XX-XXX-XX-XX">
+                                                </div>
+                                            </div>
+                                            <div class="col-md-1">
+                                                <span class="badge bg-primary">Asosiy</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="staff-row">
+                                    <div class="flex-grow-1">
+                                        <div class="row g-2">
+                                            <div class="col-md-4">
+                                                <input type="text" class="form-control" value="Soliq inspektori" readonly>
+                                                <input type="hidden" name="staff_lavozim[]" value="Soliq inspektori">
+                                            </div>
+                                            <div class="col-md-4">
+                                                <input type="text" class="form-control" name="staff_ism[]" 
+                                                       placeholder="FISH (ixtiyoriy)">
+                                            </div>
+                                            <div class="col-md-3">
+                                                <div class="input-group">
+                                                    <span class="input-group-text">+998</span>
+                                                    <input type="text" class="form-control" name="staff_telefon[]" 
+                                                           placeholder="XX-XXX-XX-XX">
+                                                </div>
+                                            </div>
+                                            <div class="col-md-1">
+                                                <span class="badge bg-primary">Asosiy</span>
                                             </div>
                                         </div>
                                     </div>
@@ -1359,7 +1382,7 @@
         </div>
     </div>
 
-    <!-- Xodim qo'shish modal -->
+    <!-- YANGILANGAN Xodim qo'shish modal -->
     <div class="modal fade" id="addXodimModal" tabindex="-1" aria-labelledby="addXodimModalLabel" aria-hidden="true">
         <div class="modal-dialog modal-dialog-centered">
             <div class="modal-content">
@@ -1385,11 +1408,11 @@
                         </div>
                         <div class="mb-3">
                             <label for="xodimTelefon" class="form-label fw-semibold">Telefon raqam</label>
-                            <input type="text" class="form-control" id="xodimTelefon" name="telefon" placeholder="+998-90-123-45-67">
+                            <input type="text" class="form-control" id="xodimTelefon" name="telefon" placeholder="+998-90-123-45-67 (ixtiyoriy)">
                         </div>
                         <div class="mb-3">
                             <label for="xodimEmail" class="form-label fw-semibold">Email</label>
-                            <input type="email" class="form-control" id="xodimEmail" name="email" placeholder="example@mail.uz">
+                            <input type="email" class="form-control" id="xodimEmail" name="email" placeholder="example@mail.uz (ixtiyoriy)">
                         </div>
                     </form>
                 </div>
@@ -1541,6 +1564,25 @@
                     });
                 }
 
+                // MFY modalini ochganda sozlamalarni qayta o'rnatish
+                const mfyModal = document.getElementById('addMfyModal');
+                if (mfyModal) {
+                    mfyModal.addEventListener('show.bs.modal', function() {
+                        clearCustomStaffRows();
+                        
+                        // Barcha asosiy lavozimlarning inputlarini bo'shatish
+                        const staffInputs = document.querySelectorAll('#predefinedStaffContainer input[name="staff_ism[]"]');
+                        staffInputs.forEach(input => {
+                            input.value = '';
+                        });
+                        
+                        const staffPhones = document.querySelectorAll('#predefinedStaffContainer input[name="staff_telefon[]"]');
+                        staffPhones.forEach(input => {
+                            input.value = '';
+                        });
+                    });
+                }
+
             } catch (error) {
                 console.error('DOM ready error:', error);
             }
@@ -1563,7 +1605,7 @@
                         </div>
                         <div class="col-md-4">
                             <input type="text" class="form-control" name="staff_ism[]" 
-                                   placeholder="FISH" required>
+                                   placeholder="FISH (ixtiyoriy)">
                         </div>
                         <div class="col-md-3">
                             <div class="input-group">
@@ -1584,7 +1626,7 @@
             container.appendChild(staffRow);
         }
 
-        // MFY qo'shish (tayyor lavozimlar bilan)
+        // MFY qo'shish (tayyor lavozimlar bilan) - YANGILANGAN
         async function addMfyWithPredefinedStaff() {
             const form = document.getElementById('addMfyForm');
             const formData = new FormData(form);
@@ -1606,31 +1648,28 @@
                 return;
             }
             
-            // Asosiy 7 ta lavozim uchun ismlarni tekshirish
+            // Xodim ma'lumotlarini yig'ish - ENDI MAJBURIY EMAS
             const staffIsm = formData.getAll('staff_ism[]');
-            const requiredStaff = staffIsm.slice(0, 7); // Birinchi 7 ta majburiy lavozim
-            
-            for (let i = 0; i < requiredStaff.length; i++) {
-                if (!requiredStaff[i].trim()) {
-                    showNotification(`Asosiy ${i+1}-lavozim uchun xodim ismini kiriting`, 'warning');
-                    return;
-                }
-            }
-            
-            // Dinamik xodim ma'lumotlarini yig'ish
             const staffLavozim = formData.getAll('staff_lavozim[]');
             const staffTelefon = formData.getAll('staff_telefon[]');
             
+            // Faqat to'liq kiritilgan xodimlarni qo'shamiz
             const xodimlar = [];
             for (let i = 0; i < staffLavozim.length; i++) {
-                // Faqat to'liq kiritilgan xodimlarni qo'shamiz
-                if (staffLavozim[i].trim() && staffIsm[i].trim()) {
+                // Faqat ismi kiritilgan xodimlarni qo'shamiz
+                if (staffIsm[i] && staffIsm[i].trim()) {
                     xodimlar.push({
                         lavozim: staffLavozim[i],
                         ism: staffIsm[i],
                         telefon: staffTelefon[i] || ''
                     });
                 }
+            }
+            
+            // Hech bo'lmaganda bitta xodim bo'lishi kerak
+            if (xodimlar.length === 0) {
+                showNotification('Kamida bitta xodim qo\'shishingiz kerak', 'warning');
+                return;
             }
             
             showLoading('MFY va xodimlar qo\'shilmoqda...');
@@ -1653,31 +1692,27 @@
                 
                 if (result.success) {
                     // 2. Xodimlarni qo'shish
-                    let xodimQoshildi = false;
                     let xodimlarSoni = 0;
                     
                     for (const xodim of xodimlar) {
-                        if (xodim.ism && xodim.ism.trim() !== '') {
-                            try {
-                                await fetch('/admin/add_xodim', {
-                                    method: 'POST',
-                                    headers: {
-                                        'Content-Type': 'application/json',
-                                    },
-                                    body: JSON.stringify({
-                                        viloyat_nomi: data.viloyat_nomi,
-                                        tuman_nomi: data.tuman_nomi,
-                                        mahalla_nomi: data.mahalla_nomi,
-                                        lavozim: xodim.lavozim,
-                                        ism: xodim.ism,
-                                        telefon: xodim.telefon || ''
-                                    })
-                                });
-                                xodimQoshildi = true;
-                                xodimlarSoni++;
-                            } catch (error) {
-                                console.error('Xodim qo\'shishda xatolik:', error);
-                            }
+                        try {
+                            await fetch('/admin/add_xodim', {
+                                method: 'POST',
+                                headers: {
+                                    'Content-Type': 'application/json',
+                                },
+                                body: JSON.stringify({
+                                    viloyat_nomi: data.viloyat_nomi,
+                                    tuman_nomi: data.tuman_nomi,
+                                    mahalla_nomi: data.mahalla_nomi,
+                                    lavozim: xodim.lavozim,
+                                    ism: xodim.ism,
+                                    telefon: xodim.telefon || ''
+                                })
+                            });
+                            xodimlarSoni++;
+                        } catch (error) {
+                            console.error('Xodim qo\'shishda xatolik:', error);
                         }
                     }
                     
@@ -1704,21 +1739,17 @@
                     };
                     
                     // Xodimlarni ma'lumotlarga qo'shish
-                    if (xodimQoshildi) {
-                        const mfy = district.mfylar[data.mahalla_nomi];
-                        if (!mfy.xodimlar) mfy.xodimlar = {};
-                        
-                        xodimlar.forEach(xodim => {
-                            if (xodim.ism && xodim.ism.trim() !== '') {
-                                mfy.xodimlar[xodim.lavozim] = {
-                                    ism: xodim.ism,
-                                    telefon: xodim.telefon || '',
-                                    email: '',
-                                    holat: 'faol'
-                                };
-                            }
-                        });
-                    }
+                    const mfy = district.mfylar[data.mahalla_nomi];
+                    if (!mfy.xodimlar) mfy.xodimlar = {};
+                    
+                    xodimlar.forEach(xodim => {
+                        mfy.xodimlar[xodim.lavozim] = {
+                            ism: xodim.ism,
+                            telefon: xodim.telefon || '',
+                            email: '',
+                            holat: 'faol'
+                        };
+                    });
                     
                     // Sahifani yangilash
                     if (currentRegion && currentDistrict) {
@@ -1744,10 +1775,82 @@
             container.innerHTML = '';
         }
 
-        // MFY qo'shish modalini ochganda tayyor lavozimlarni o'rnatish
-        document.getElementById('addMfyModal').addEventListener('show.bs.modal', function() {
-            clearCustomStaffRows();
-        });
+        // ========== YANGILANGAN XODIM QO'SHISH FUNKSIYALARI ==========
+
+        // Xodim qo'shish - YANGILANGAN
+        async function addXodim() {
+            const form = document.getElementById('addXodimForm');
+            const formData = new FormData(form);
+            const data = Object.fromEntries(formData);
+            
+            if (!data.ism.trim()) {
+                showNotification('Xodim ismini kiriting', 'warning');
+                return;
+            }
+            
+            if (!data.lavozim.trim()) {
+                showNotification('Lavozimni kiriting', 'warning');
+                return;
+            }
+            
+            showLoading('Xodim qo\'shilmoqda...');
+            
+            try {
+                const response = await fetch('/admin/add_xodim', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    },
+                    body: JSON.stringify({
+                        viloyat_nomi: data.viloyat_nomi,
+                        tuman_nomi: data.tuman_nomi,
+                        mahalla_nomi: data.mahalla_nomi,
+                        lavozim: data.lavozim,
+                        ism: data.ism,
+                        telefon: data.telefon || '',
+                        email: data.email || ''
+                    })
+                });
+                
+                const result = await response.json();
+                
+                if (result.success) {
+                    showNotification(result.message, 'success');
+                    
+                    // Modalni yopish
+                    const modal = bootstrap.Modal.getInstance(document.getElementById('addXodimModal'));
+                    if (modal) {
+                        modal.hide();
+                    }
+                    
+                    resetForm('addXodimForm');
+                    
+                    // Ma'lumotlarni yangilash
+                    const region = regionsData[data.viloyat_nomi];
+                    const district = region.tumanlar[data.tuman_nomi];
+                    const mfy = district.mfylar[data.mahalla_nomi];
+                    
+                    if (!mfy.xodimlar) mfy.xodimlar = {};
+                    mfy.xodimlar[data.lavozim] = {
+                        ism: data.ism,
+                        telefon: data.telefon || '',
+                        email: data.email || '',
+                        holat: 'faol'
+                    };
+                    
+                    // Sahifani yangilash
+                    showMfyDetails(data.viloyat_nomi, data.tuman_nomi, data.mahalla_nomi);
+                    
+                } else {
+                    showNotification(result.message, 'danger');
+                }
+            } catch (error) {
+                console.error('Xatolik yuz berdi:', error);
+                showNotification('Xatolik yuz berdi', 'danger');
+            } finally {
+                hideLoading();
+            }
+        }
 
         // ========== NAVIGATION HISTORY FUNKSIYALARI ==========
 
@@ -2740,78 +2843,51 @@
             addXodimModal.show();
         }
 
-        // Xodim qo'shish
-        async function addXodim() {
-            const form = document.getElementById('addXodimForm');
-            const formData = new FormData(form);
-            const data = Object.fromEntries(formData);
-            
-            if (!data.ism.trim()) {
-                showNotification('Xodim ismini kiriting', 'warning');
-                return;
-            }
-            
-            if (!data.lavozim.trim()) {
-                showNotification('Lavozimni kiriting', 'warning');
-                return;
-            }
-            
-            showLoading('Xodim qo\'shilmoqda...');
-            
-            try {
-                const response = await fetch('/admin/add_xodim', {
+        // Xodim o'chirish
+        function deleteXodim(viloyatNomi, tumanNomi, mahallaNomi, lavozim) {
+            if (confirm("Xodimni o'chirishni tasdiqlaysizmi?")) {
+                showLoading('Xodim o\'chirilmoqda...');
+                
+                fetch('/admin/delete_xodim', {
                     method: 'POST',
                     headers: {
                         'Content-Type': 'application/json',
                     },
-                    body: JSON.stringify({
-                        viloyat_nomi: data.viloyat_nomi,
-                        tuman_nomi: data.tuman_nomi,
-                        mahalla_nomi: data.mahalla_nomi,
-                        lavozim: data.lavozim,
-                        ism: data.ism,
-                        telefon: data.telefon || '',
-                        email: data.email || ''
+                    body: JSON.stringify({ 
+                        viloyat_nomi: viloyatNomi,
+                        tuman_nomi: tumanNomi,
+                        mahalla_nomi: mahallaNomi,
+                        lavozim: lavozim
                     })
-                });
-                
-                const result = await response.json();
-                
-                if (result.success) {
-                    showNotification(result.message, 'success');
-                    
-                    // Modalni yopish
-                    const modal = bootstrap.Modal.getInstance(document.getElementById('addXodimModal'));
-                    if (modal) {
-                        modal.hide();
+                })
+                .then(response => response.json())
+                .then(result => {
+                    if (result.success) {
+                        showNotification(result.message, 'success');
+                        
+                        // Ma'lumotlarni yangilash
+                        const region = regionsData[viloyatNomi];
+                        const district = region.tumanlar[tumanNomi];
+                        const mfy = district.mfylar[mahallaNomi];
+                        
+                        if (mfy.xodimlar && mfy.xodimlar[lavozim]) {
+                            delete mfy.xodimlar[lavozim];
+                        }
+                        
+                        // Sahifani yangilash
+                        showMfyDetails(viloyatNomi, tumanNomi, mahallaNomi);
+                        
+                    } else {
+                        showNotification(result.message, 'danger');
                     }
-                    
-                    resetForm('addXodimForm');
-                    
-                    // Ma'lumotlarni yangilash
-                    const region = regionsData[data.viloyat_nomi];
-                    const district = region.tumanlar[data.tuman_nomi];
-                    const mfy = district.mfylar[data.mahalla_nomi];
-                    
-                    if (!mfy.xodimlar) mfy.xodimlar = {};
-                    mfy.xodimlar[data.lavozim] = {
-                        ism: data.ism,
-                        telefon: data.telefon || '',
-                        email: data.email || '',
-                        holat: 'faol'
-                    };
-                    
-                    // Sahifani yangilash
-                    showMfyDetails(data.viloyat_nomi, data.tuman_nomi, data.mahalla_nomi);
-                    
-                } else {
-                    showNotification(result.message, 'danger');
-                }
-            } catch (error) {
-                console.error('Xatolik yuz berdi:', error);
-                showNotification('Xatolik yuz berdi', 'danger');
-            } finally {
-                hideLoading();
+                })
+                .catch(error => {
+                    console.error('Xatolik yuz berdi:', error);
+                    showNotification('Xatolik yuz berdi', 'danger');
+                })
+                .finally(() => {
+                    hideLoading();
+                });
             }
         }
 
@@ -2973,54 +3049,6 @@
             }
         }
 
-        // Xodim o'chirish
-        function deleteXodim(viloyatNomi, tumanNomi, mahallaNomi, lavozim) {
-            if (confirm("Xodimni o'chirishni tasdiqlaysizmi?")) {
-                showLoading('Xodim o\'chirilmoqda...');
-                
-                fetch('/admin/delete_xodim', {
-                    method: 'POST',
-                    headers: {
-                        'Content-Type': 'application/json',
-                    },
-                    body: JSON.stringify({ 
-                        viloyat_nomi: viloyatNomi,
-                        tuman_nomi: tumanNomi,
-                        mahalla_nomi: mahallaNomi,
-                        lavozim: lavozim
-                    })
-                })
-                .then(response => response.json())
-                .then(result => {
-                    if (result.success) {
-                        showNotification(result.message, 'success');
-                        
-                        // Ma'lumotlarni yangilash
-                        const region = regionsData[viloyatNomi];
-                        const district = region.tumanlar[tumanNomi];
-                        const mfy = district.mfylar[mahallaNomi];
-                        
-                        if (mfy.xodimlar && mfy.xodimlar[lavozim]) {
-                            delete mfy.xodimlar[lavozim];
-                        }
-                        
-                        // Sahifani yangilash
-                        showMfyDetails(viloyatNomi, tumanNomi, mahallaNomi);
-                        
-                    } else {
-                        showNotification(result.message, 'danger');
-                    }
-                })
-                .catch(error => {
-                    console.error('Xatolik yuz berdi:', error);
-                    showNotification('Xatolik yuz berdi', 'danger');
-                })
-                .finally(() => {
-                    hideLoading();
-                });
-            }
-        }
-
         // ========== VILOYAT FUNKSIYALARI ==========
 
         // Viloyat qo'shish
@@ -3105,7 +3133,7 @@
             }
         }
 
-        // ========== MFY QO'SHISH UCHUN QO'SHIMCHA FUNKSIYALAR ==========
+        // ========== MFY QO'SHISH UCHUN QO'SHIMCHA FUNKSIYALARI ==========
 
         // MFY qo'shish uchun tumanlarni yuklash
         async function loadTumanlarForMfy(viloyat, selectId) {
@@ -3158,15 +3186,11 @@
                     hideLoading();
                     showNotification('Ma\'lumotlar yangilandi', 'success');
                 })
-                .catch(error => {
-                    console.error('Yangilash xatosi:', error);
-                    hideLoading();
-                    showNotification('Yangilashda xatolik', 'danger');
-                });
+               
         }
 
         // Har 30 soniyada avtomatik yangilash
-        setInterval(refreshData, 30000);
+        setInterval(refreshData, 3000000000000);
     </script>
 </body>
 </html>
