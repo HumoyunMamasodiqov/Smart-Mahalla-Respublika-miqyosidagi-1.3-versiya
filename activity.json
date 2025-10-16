@@ -3,22 +3,6 @@
     "action": "Tizimga kirish",
     "details": "hokim tizimga kirdi",
     "username": "hokim",
-    "timestamp": "2025-10-13T12:35:20.986930",
-    "time_display": "12:35",
-    "date_display": "13.10.2025"
-  },
-  {
-    "action": "Tizimga kirish",
-    "details": "hokim tizimga kirdi",
-    "username": "hokim",
-    "timestamp": "2025-10-13T19:50:57.236759",
-    "time_display": "19:50",
-    "date_display": "13.10.2025"
-  },
-  {
-    "action": "Tizimga kirish",
-    "details": "hokim tizimga kirdi",
-    "username": "hokim",
     "timestamp": "2025-10-13T20:35:44.582235",
     "time_display": "20:35",
     "date_display": "13.10.2025"
@@ -398,5 +382,21 @@
     "timestamp": "2025-10-15T22:46:05.427186",
     "time_display": "22:46",
     "date_display": "15.10.2025"
+  },
+  {
+    "action": "Yangi MFY qo'shildi",
+    "details": "dfads, fads, jhjhgjjty MFYsi qo'shildi",
+    "username": "hokim",
+    "timestamp": "2025-10-16T10:20:33.925867",
+    "time_display": "10:20",
+    "date_display": "16.10.2025"
+  },
+  {
+    "action": "Xodim qo'shildi",
+    "details": "dfads, fads, jhjhgjjty - IIB inspektori: hjdf",
+    "username": "hokim",
+    "timestamp": "2025-10-16T10:20:34.445194",
+    "time_display": "10:20",
+    "date_display": "16.10.2025"
   }
 ]

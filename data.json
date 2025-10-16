@@ -739,6 +739,55 @@
             "foydalanuvchilar_soni": "0",
             "yaratilgan_vaqt": "2025-10-07T07:17:41.036380",
             "holat": "faol"
+          },
+          "jhjhgjjty": {
+            "xodimlar": {
+              "hokim": {
+                "ism": "",
+                "telefon": "",
+                "email": "",
+                "holat": "faol"
+              },
+              "2-sektor_rahbari": {
+                "ism": "",
+                "telefon": "",
+                "email": "",
+                "holat": "faol"
+              },
+              "mfy_raisi": {
+                "ism": "",
+                "telefon": "",
+                "email": "",
+                "holat": "faol"
+              },
+              "iib_inspektori": {
+                "ism": "",
+                "telefon": "",
+                "email": "",
+                "holat": "faol"
+              },
+              "hokim_yordamchisi": {
+                "ism": "",
+                "telefon": "",
+                "email": "",
+                "holat": "faol"
+              },
+              "yoshlar_yetakchisi": {
+                "ism": "",
+                "telefon": "",
+                "email": "",
+                "holat": "faol"
+              },
+              "IIB inspektori": {
+                "ism": "hjdf",
+                "telefon": "hdf",
+                "email": "",
+                "holat": "faol"
+              }
+            },
+            "foydalanuvchilar_soni": "0",
+            "yaratilgan_vaqt": "2025-10-16T10:20:33.904294",
+            "holat": "faol"
           }
         }
       }
